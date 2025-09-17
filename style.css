@@ -4,6 +4,11 @@
   box-sizing: border-box;
 }
 
+.figtree {
+  font-family: "Figtree", sans-serif;
+  font-style: normal;
+}
+
 body {
   background-color: #f5d04e;
   display: flex;
@@ -14,7 +19,7 @@ body {
 }
 
 .card-container {
-  background-color: #FFFFFF;
+  background-color: #ffffff;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -32,15 +37,14 @@ body {
   display: flex;
   justify-content: center;
   padding: 24px;
-
 }
 
 .card-top-image img {
-  
 }
 
 .card-text-content {
   padding: 24px;
+  font-family: Figtree
 }
 
 .category-text {
@@ -49,41 +53,29 @@ body {
   color: hsl(0, 0%, 7%);
   height: 24px;
   width: 80px;
-  font-family: franklin gothic medium;
-  font-size: 14px;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
 .date-text {
-
 }
 
 .title-text {
-
 }
 
 .description-text {
   color: hsl(0, 0%, 42%);
-  font-size: 16px;
-  font-family: franklin gothic;
-  
 }
 
 .avatar {
-  
 }
 
 .avatar-icon {
-  
 }
 
 .avatar-name {
-  
 }
 
 footer {
-  
 }
-
